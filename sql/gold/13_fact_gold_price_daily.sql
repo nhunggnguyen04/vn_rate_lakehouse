@@ -1,0 +1,4 @@
+-- MERGE fact_gold_price_daily cho ngày {dt}
+-- Tác giả: Nguyễn Hồng Nhung
+-- Tuần thực hiện: 4
+-- TODO

@@ -1,0 +1,5 @@
+# Tác giả: Nguyễn Hồng Nhung
+# Sao chép thành terraform.tfvars và điền giá trị. Không commit terraform.tfvars.
+region      = "us-east-1"
+bucket_name = "vn-rate-lake-<ten-ban>"
+alert_email = "<email-cua-ban>"

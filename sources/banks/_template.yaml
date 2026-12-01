@@ -1,0 +1,10 @@
+# Tác giả: Nguyễn Hồng Nhung
+# Mẫu cấu hình một ngân hàng. Sao chép thành <bank_code>.yaml.
+bank_code: XXX
+bank_name: Tên ngân hàng
+url: https://...
+channel: quay            # quay | online
+table_index: 0           # vị trí bảng trong pandas.read_html
+columns:                 # ánh xạ cột của trang -> cột chuẩn
+  term: "Kỳ hạn"
+  rate: "Lãi suất"

@@ -1,0 +1,4 @@
+-- CREATE TABLE clean.fx_rate (Iceberg)
+-- Tác giả: Nguyễn Hồng Nhung
+-- Tuần thực hiện: 3
+-- TODO

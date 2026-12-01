@@ -1,0 +1,4 @@
+-- CREATE TABLE gold.fact_fx_rate_daily (Iceberg)
+-- Tác giả: Nguyễn Hồng Nhung
+-- Tuần thực hiện: 4
+-- TODO

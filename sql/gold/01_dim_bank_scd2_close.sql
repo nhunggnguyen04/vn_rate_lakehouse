@@ -1,0 +1,4 @@
+-- SCD2 bước 1: đóng bản ghi dim_bank đang hiệu lực khi thuộc tính thay đổi
+-- Tác giả: Nguyễn Hồng Nhung
+-- Tuần thực hiện: 4
+-- TODO

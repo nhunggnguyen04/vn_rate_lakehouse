@@ -1,0 +1,5 @@
+# Tác giả: Nguyễn Hồng Nhung
+# Bộ 20 câu đánh giá chatbot (tuần 6). Mỗi câu: question, expected (đáp án đúng hoặc tiêu chí), tool (tool kỳ vọng).
+- question: "Gửi online 6 tháng ở ngân hàng nào lãi cao nhất hôm nay?"
+  expected: "TODO"
+  tool: get_best_rates

@@ -1,0 +1,4 @@
+-- Ghi đè mart_best_rate cho ngày {dt}
+-- Tác giả: Nguyễn Hồng Nhung
+-- Tuần thực hiện: 4
+-- TODO

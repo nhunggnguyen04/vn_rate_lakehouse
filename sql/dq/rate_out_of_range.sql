@@ -1,0 +1,4 @@
+-- DQ: rate_pct ngoài khoảng 0–15. Trả về số dòng vi phạm.
+-- Tác giả: Nguyễn Hồng Nhung
+-- Tuần thực hiện: 5
+-- TODO

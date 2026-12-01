@@ -1,0 +1,8 @@
+bank_code,bank_name,bank_type
+VCB,Vietcombank,quoc_doanh
+BIDV,BIDV,quoc_doanh
+CTG,VietinBank,quoc_doanh
+AGR,Agribank,quoc_doanh
+ACB,ACB,tmcp
+TCB,Techcombank,tmcp
+MBB,MB,tmcp

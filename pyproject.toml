@@ -1,0 +1,35 @@
+# Tác giả: Nguyễn Hồng Nhung
+[project]
+name = "vnrate"
+version = "0.1.0"
+description = "Lakehouse lãi suất – tỷ giá – giá vàng trên AWS"
+authors = [{ name = "Nguyễn Hồng Nhung" }]
+requires-python = ">=3.12"
+dependencies = [
+    "requests>=2.32",
+    "pandas>=2.2",
+    "lxml>=5.0",
+    "pyyaml>=6.0",
+    "pydantic>=2.7",
+    "boto3>=1.35",
+    "awswrangler>=3.9",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+chatbot = ["streamlit>=1.38"]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"

@@ -1,0 +1,4 @@
+-- CREATE TABLE clean.gold_price (Iceberg)
+-- Tác giả: Nguyễn Hồng Nhung
+-- Tuần thực hiện: 3
+-- TODO

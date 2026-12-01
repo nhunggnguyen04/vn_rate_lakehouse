@@ -1,0 +1,4 @@
+-- DQ: Trùng khóa grain trong các fact. Trả về số dòng vi phạm.
+-- Tác giả: Nguyễn Hồng Nhung
+-- Tuần thực hiện: 5
+-- TODO

@@ -1,0 +1,4 @@
+-- DQ: Giá vàng/tỷ giá lệch > 10% so với ngày trước. Trả về số dòng vi phạm.
+-- Tác giả: Nguyễn Hồng Nhung
+-- Tuần thực hiện: 5
+-- TODO

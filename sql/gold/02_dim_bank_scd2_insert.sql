@@ -1,0 +1,4 @@
+-- SCD2 bước 2: chèn phiên bản mới của dim_bank
+-- Tác giả: Nguyễn Hồng Nhung
+-- Tuần thực hiện: 4
+-- TODO

@@ -1,0 +1,4 @@
+-- CREATE TABLE gold.dim_date (Iceberg)
+-- Tác giả: Nguyễn Hồng Nhung
+-- Tuần thực hiện: 4
+-- TODO

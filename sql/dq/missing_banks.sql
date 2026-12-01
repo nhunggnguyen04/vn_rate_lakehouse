@@ -1,0 +1,4 @@
+-- DQ: Ngân hàng trong sources/ không có dữ liệu ngày {dt}. Trả về số dòng vi phạm.
+-- Tác giả: Nguyễn Hồng Nhung
+-- Tuần thực hiện: 5
+-- TODO

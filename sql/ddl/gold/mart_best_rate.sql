@@ -1,0 +1,4 @@
+-- CREATE TABLE gold.mart_best_rate (Iceberg)
+-- Tác giả: Nguyễn Hồng Nhung
+-- Tuần thực hiện: 4
+-- TODO
